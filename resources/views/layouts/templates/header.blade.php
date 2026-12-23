@@ -70,9 +70,9 @@
         <a
             href="#hero"
             class="logo d-flex align-items-center me-auto"
-            aria-label="Umer Saleem Portfolio Home"
+            aria-label="CandyCode Coffee · {{ $copy['header_1'] }} home"
         >
-            <span class="wordmark">{{ $copy['header_1'] }}<span>.</span></span>
+            <img class="cc-logo" src="/brand/candycode-dark.svg" alt="CandyCode Coffee">
         </a>
         <!-- End Logo -->
 

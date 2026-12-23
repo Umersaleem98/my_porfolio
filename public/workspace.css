@@ -38,3 +38,9 @@
 .workspace .brief-upload input[type=file]{margin:0;padding:8px;border:none;font-size:14px;text-overflow:ellipsis}
 .brief-upload input::file-selector-button{background:#e1d6ff;border:none;border-radius:7px;padding:10px 14px;margin-right:10px;color:#241643;cursor:pointer;font-weight:600}
 .workspace #clear-file{justify-self:start;color:#dfd1ff;background:transparent;padding:4px 0;text-decoration:underline}
+
+#header .logo img.cc-logo, img.cc-logo {display:block;width:190px;height:auto;max-height:none;max-width:100%;margin:0}
+.brand img.cc-logo {width:166px}
+@media(max-width:1199px){#header .logo img.cc-logo{width:162px}}
+@media(max-width:575px){#header .logo img.cc-logo{width:128px} header .brand img.cc-logo{width:114px}}
+@media(max-width:380px){#header .logo img.cc-logo{width:106px} header .brand img.cc-logo{width:40px;content:url('/brand/favicon.svg')}}

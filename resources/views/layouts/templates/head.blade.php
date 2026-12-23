@@ -10,7 +10,7 @@
     <meta name="description" content="{{ $copy['meta_description'] }}">
     <meta name="theme-color" content="#0b0d16">
 
-    <link rel="icon" href="/us.svg">
+    <link rel="icon" href="/brand/favicon.svg"><link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
 
@@ -51,5 +51,5 @@
         rel="stylesheet"
     >
 <link rel="stylesheet" href="/studio.css">
-<link href="/workspace.css?v=1" rel="stylesheet">
+<link href="/workspace.css?v=3" rel="stylesheet">
 </head>
