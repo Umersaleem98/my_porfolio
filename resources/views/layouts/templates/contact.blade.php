@@ -3,14 +3,12 @@
 
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Contact</span>
+        <span class="subtitle">{{ $copy['contact_4'] }}</span>
 
-        <h2>Let’s Build Something Valuable</h2>
+        <h2>{{ $copy['contact_5'] }}</h2>
 
         <p>
-            Have a software project, collaboration opportunity, or technical
-            challenge? Share your requirements and let’s discuss how your idea
-            can be transformed into a secure, scalable, and professional solution.
+            {{ $copy['contact_6'] }}
         </p>
     </div>
     <!-- End Section Title -->
@@ -35,8 +33,8 @@
                     </div>
 
                     <div>
-                        <h3>Location</h3>
-                        <p>Pakistan</p>
+                        <h3>{{ $copy['contact_7'] }}</h3>
+                        <p>{{ $copy['contact_8'] }}</p>
                     </div>
                 </div>
 
@@ -46,11 +44,11 @@
                     </div>
 
                     <div>
-                        <h3>Email Me</h3>
+                        <h3>{{ $copy['contact_9'] }}</h3>
 
                         <p>
-                            <a href="mailto:umer.saleem.abbasi109@gmail.com">
-                                umer.saleem.abbasi109@gmail.com
+                            <a href="{{ $copy['contact_1'] }}">
+                                {{ $copy['contact_10'] }}
                             </a>
                         </p>
                     </div>
@@ -62,11 +60,10 @@
                     </div>
 
                     <div>
-                        <h3>Professional Availability</h3>
+                        <h3>{{ $copy['contact_11'] }}</h3>
 
                         <p>
-                            Available for software development roles,
-                            freelance projects, and professional collaborations.
+                            {{ $copy['contact_12'] }}
                         </p>
                     </div>
                 </div>
@@ -77,15 +74,15 @@
                     </div>
 
                     <div>
-                        <h3>GitHub Profile</h3>
+                        <h3>{{ $copy['contact_13'] }}</h3>
 
                         <p>
                             <a
-                                href="https://github.com/Umersaleem98"
+                                href="{{ $copy['contact_2'] }}"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                github.com/Umersaleem98
+                                {{ $copy['contact_14'] }}
                             </a>
                         </p>
                     </div>
@@ -97,15 +94,15 @@
                     </div>
 
                     <div>
-                        <h3>LinkedIn Profile</h3>
+                        <h3>{{ $copy['contact_15'] }}</h3>
 
                         <p>
                             <a
-                                href="https://www.linkedin.com/in/umer-saleem-4154ba1ba/"
+                                href="{{ $copy['contact_3'] }}"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                Connect on LinkedIn
+                                {{ $copy['contact_16'] }}
                             </a>
                         </p>
                     </div>
@@ -121,7 +118,7 @@
                 data-aos-delay="300"
             >
                 <form
-                    id="contactForm"
+                    id="contactForm" @if($preview) onsubmit="return false" @endif
                     action="{{ route('contact.store') }}"
                     method="POST"
                     class="contact-form"
@@ -392,7 +389,7 @@
                         class="modal-title"
                         id="contactSuccessModalLabel"
                     >
-                        Message Sent Successfully
+                        {{ $copy['contact_17'] }}
                     </h5>
 
                     <button
@@ -412,7 +409,7 @@
                     </div>
 
                     <h4 class="mb-3">
-                        Thank You!
+                        {{ $copy['contact_18'] }}
                     </h4>
 
                     <p class="mb-0">
@@ -426,7 +423,7 @@
                         class="btn btn-success px-4"
                         data-bs-dismiss="modal"
                     >
-                        Done
+                        {{ $copy['contact_19'] }}
                     </button>
                 </div>
 
@@ -453,7 +450,7 @@
                         class="modal-title"
                         id="contactErrorModalLabel"
                     >
-                        Please Check Your Information
+                        {{ $copy['contact_21'] }}
                     </h5>
 
                     <button
@@ -473,8 +470,7 @@
                     </div>
 
                     <p class="text-center">
-                        Your message could not be submitted because some
-                        information requires correction.
+                        {{ $copy['contact_22'] }}
                     </p>
 
                     <ul class="mb-0">
@@ -492,7 +488,7 @@
                         class="btn btn-danger px-4"
                         data-bs-dismiss="modal"
                     >
-                        Review Form
+                        {{ $copy['contact_24'] }}
                     </button>
                 </div>
 

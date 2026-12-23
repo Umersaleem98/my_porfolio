@@ -31,6 +31,10 @@ return [
     */
 
     'connections' => [
+        'inquiries'=>[
+            'driver'=>'sqlite','database'=>env('INQUIRY_DATABASE',env('SHARED_INQUIRIES',false) ? base_path('../umer-live/database/database.sqlite') : database_path('database.sqlite')),
+            'prefix'=>'','foreign_key_constraints'=>true,'busy_timeout'=>5000,
+        ],
 
         'sqlite' => [
             'driver' => 'sqlite',

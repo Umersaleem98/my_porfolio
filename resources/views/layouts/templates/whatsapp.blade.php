@@ -237,20 +237,19 @@
             <span class="whatsapp-online-dot"></span>
 
             <h4 class="whatsapp-chat-title">
-                Live WhatsApp Chat
+                {{ $copy['whatsapp_2'] }}
             </h4>
         </div>
 
         <p class="whatsapp-chat-message">
-            Hi! Have a software project in mind? Message me to discuss
-            your requirements and get a professional consultation.
+            {{ $copy['whatsapp_3'] }}
         </p>
     </div>
 
     <!-- Floating Button -->
     <div class="whatsapp-button-wrapper">
         <a
-            href="https://wa.me/923122096659?text=Hello%20Umer%20Saleem%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20software%20development%20project.%20Please%20let%20me%20know%20when%20you%20are%20available."
+            href="{{ $copy['whatsapp_1'] }}"
             class="whatsapp-button"
             target="_blank"
             rel="noopener noreferrer"
@@ -265,7 +264,7 @@
         </a>
 
         <p class="whatsapp-floating-text">
-            Live Chat
+            {{ $copy['whatsapp_4'] }}
         </p>
     </div>
 

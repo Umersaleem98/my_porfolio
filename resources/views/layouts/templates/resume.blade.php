@@ -3,14 +3,12 @@
 
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Resume</span>
+        <span class="subtitle">{{ $copy['resume_1'] }}</span>
 
-        <h2>Professional Resume</h2>
+        <h2>{{ $copy['resume_2'] }}</h2>
 
         <p>
-            A results-driven Software Engineer with over three years of experience
-            designing, developing, and maintaining scalable web platforms, backend
-            systems, administrative portals, REST APIs, and cross-platform applications.
+            {{ $copy['resume_3'] }}
         </p>
     </div>
     <!-- End Section Title -->
@@ -33,16 +31,13 @@
                     >
                         <div class="header-content">
                             <span class="section-badge">
-                                Experience
+                                {{ $copy['resume_4'] }}
                             </span>
 
-                            <h2>Professional Journey</h2>
+                            <h2>{{ $copy['resume_5'] }}</h2>
 
                             <p>
-                                My professional journey reflects continuous growth
-                                across software engineering, Laravel development,
-                                system architecture, platform modernization, and
-                                full-stack application development.
+                                {{ $copy['resume_6'] }}
                             </p>
                         </div>
                     </div>
@@ -61,46 +56,40 @@
                                 </div>
 
                                 <div class="period-badge">
-                                    Current
+                                    {{ $copy['resume_7'] }}
                                 </div>
                             </div>
 
                             <div class="card-body">
-                                <h3>Software Engineer</h3>
+                                <h3>{{ $copy['resume_8'] }}</h3>
 
                                 <p class="company-name">
-                                    Zakat Foundation Institute
+                                    {{ $copy['resume_9'] }}
                                 </p>
 
                                 <span class="duration">
-                                    March 2025 – Present
+                                    {{ $copy['resume_10'] }}
                                 </span>
 
                                 <p class="description">
-                                    Responsible for developing, modernizing, and
-                                    maintaining institutional web platforms. My work
-                                    includes application architecture, responsive
-                                    interface development, content management,
-                                    performance optimization, technical integrations,
-                                    and the delivery of reliable digital solutions
-                                    aligned with organizational requirements.
+                                    {{ $copy['resume_11'] }}
                                 </p>
 
                                 <div class="skills-tags">
                                     <span class="skill-tag">
-                                        Web Architecture
+                                        {{ $copy['resume_12'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        Laravel
+                                        {{ $copy['resume_13'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        WordPress
+                                        {{ $copy['resume_14'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        System Integration
+                                        {{ $copy['resume_15'] }}
                                     </span>
                                 </div>
                             </div>
@@ -118,46 +107,40 @@
                                 </div>
 
                                 <div class="period-badge">
-                                    Current
+                                    {{ $copy['resume_7'] }}
                                 </div>
                             </div>
 
                             <div class="card-body">
-                                <h3>Software Engineer – MTO</h3>
+                                <h3>{{ $copy['resume_16'] }}</h3>
 
                                 <p class="company-name">
-                                    National University of Sciences and Technology
+                                    {{ $copy['resume_17'] }}
                                 </p>
 
                                 <span class="duration">
-                                    May 2024 – Present
+                                    {{ $copy['resume_18'] }}
                                 </span>
 
                                 <p class="description">
-                                    Contributing to the design and development of
-                                    institutional digital platforms, including
-                                    role-based systems, administrative dashboards,
-                                    workflow automation, database-driven applications,
-                                    and user-focused portals. I translate operational
-                                    requirements into secure, structured, and scalable
-                                    software solutions.
+                                    {{ $copy['resume_19'] }}
                                 </p>
 
                                 <div class="skills-tags">
                                     <span class="skill-tag">
-                                        Laravel Architecture
+                                        {{ $copy['resume_20'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        Role-Based Systems
+                                        {{ $copy['resume_21'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        Workflow Automation
+                                        {{ $copy['resume_22'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        Platform Deployment
+                                        {{ $copy['resume_23'] }}
                                     </span>
                                 </div>
                             </div>
@@ -176,36 +159,31 @@
                             </div>
 
                             <div class="card-body">
-                                <h3>PHP/Laravel Developer</h3>
+                                <h3>{{ $copy['resume_24'] }}</h3>
 
                                 <p class="company-name">
-                                    Glow Logix
+                                    {{ $copy['resume_25'] }}
                                 </p>
 
                                 <span class="duration">
-                                    January 2024 – May 2024
+                                    {{ $copy['resume_26'] }}
                                 </span>
 
                                 <p class="description">
-                                    Developed and maintained database-driven web
-                                    applications using structured Laravel
-                                    architecture. Contributed to backend modules,
-                                    responsive interfaces, database operations,
-                                    application debugging, and feature implementation
-                                    based on business and client requirements.
+                                    {{ $copy['resume_27'] }}
                                 </p>
 
                                 <div class="skills-tags">
                                     <span class="skill-tag">
-                                        Laravel
+                                        {{ $copy['resume_13'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        Application Development
+                                        {{ $copy['resume_28'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        Database Systems
+                                        {{ $copy['resume_29'] }}
                                     </span>
                                 </div>
                             </div>
@@ -224,35 +202,31 @@
                             </div>
 
                             <div class="card-body">
-                                <h3>PHP/Laravel Developer</h3>
+                                <h3>{{ $copy['resume_24'] }}</h3>
 
                                 <p class="company-name">
-                                    Swem Technology
+                                    {{ $copy['resume_30'] }}
                                 </p>
 
                                 <span class="duration">
-                                    July 2023 – December 2023
+                                    {{ $copy['resume_31'] }}
                                 </span>
 
                                 <p class="description">
-                                    Built and supported responsive web applications
-                                    while strengthening practical expertise in
-                                    Laravel development, structured backend systems,
-                                    database management, reusable components,
-                                    debugging, and collaborative software delivery.
+                                    {{ $copy['resume_32'] }}
                                 </p>
 
                                 <div class="skills-tags">
                                     <span class="skill-tag">
-                                        Laravel Development
+                                        {{ $copy['resume_33'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        Backend Architecture
+                                        {{ $copy['resume_34'] }}
                                     </span>
 
                                     <span class="skill-tag">
-                                        Responsive Systems
+                                        {{ $copy['resume_35'] }}
                                     </span>
                                 </div>
                             </div>
@@ -274,17 +248,13 @@
                     >
                         <div class="header-content">
                             <span class="section-badge">
-                                Education
+                                {{ $copy['resume_36'] }}
                             </span>
 
-                            <h2>Academic Background</h2>
+                            <h2>{{ $copy['resume_37'] }}</h2>
 
                             <p>
-                                My academic foundation in Information Technology,
-                                supported by professional Laravel training and
-                                continuous framework-based learning, enables me to
-                                approach software development with both technical
-                                knowledge and practical engineering experience.
+                                {{ $copy['resume_38'] }}
                             </p>
                         </div>
                     </div>
@@ -305,28 +275,23 @@
                                 <div class="timeline-content">
                                     <div class="education-meta">
                                         <span class="degree-level">
-                                            Bachelor’s Degree
+                                            {{ $copy['resume_39'] }}
                                         </span>
                                     </div>
 
                                     <h4>
-                                        Bachelor of Science in Information Technology
+                                        {{ $copy['resume_40'] }}
                                     </h4>
 
                                     <p class="description">
-                                        Developed a strong academic foundation in
-                                        software development, database systems,
-                                        information systems, web technologies,
-                                        programming concepts, system analysis, and
-                                        software project development.
+                                        {{ $copy['resume_41'] }}
                                     </p>
 
                                     <div class="achievement">
                                         <i class="bi bi-patch-check"></i>
 
                                         <span>
-                                            Software and Information Technology
-                                            Foundation
+                                            {{ $copy['resume_42'] }}
                                         </span>
                                     </div>
                                 </div>
@@ -341,35 +306,31 @@
                                 <div class="timeline-content">
                                     <div class="education-meta">
                                         <span class="year-range">
-                                            2022
+                                            {{ $copy['resume_43'] }}
                                         </span>
 
                                         <span class="degree-level">
-                                            Certification
+                                            {{ $copy['resume_44'] }}
                                         </span>
                                     </div>
 
                                     <h4>
-                                        Laravel Development Certification
+                                        {{ $copy['resume_45'] }}
                                     </h4>
 
                                     <p class="institution">
-                                        SEECS, NUST Islamabad
+                                        {{ $copy['resume_46'] }}
                                     </p>
 
                                     <p class="description">
-                                        Completed professional training in Laravel
-                                        application development with a focus on
-                                        structured architecture, secure application
-                                        workflows, database integration, reusable
-                                        components, and scalable web solutions.
+                                        {{ $copy['resume_47'] }}
                                     </p>
 
                                     <div class="achievement">
                                         <i class="bi bi-award"></i>
 
                                         <span>
-                                            Professional Laravel Development Training
+                                            {{ $copy['resume_48'] }}
                                         </span>
                                     </div>
                                 </div>
@@ -384,69 +345,65 @@
                                 <div class="timeline-content">
                                     <div class="education-meta">
                                         <span class="year-range">
-                                            Ongoing
+                                            {{ $copy['resume_49'] }}
                                         </span>
 
                                         <span class="degree-level">
-                                            Professional Development
+                                            {{ $copy['resume_50'] }}
                                         </span>
                                     </div>
 
                                     <h4>
-                                        Software Development Architecture
+                                        {{ $copy['resume_51'] }}
                                     </h4>
 
                                     <p class="institution">
-                                        Framework-Based Engineering
+                                        {{ $copy['resume_52'] }}
                                     </p>
 
                                     <p class="description">
-                                        Continuously developing practical expertise
-                                        in modern application architecture, API-driven
-                                        systems, full-stack platforms, cross-platform
-                                        development, performance optimization, and
-                                        scalable software engineering practices.
+                                        {{ $copy['resume_53'] }}
                                     </p>
 
                                     <div class="certifications-list">
 
                                         <div class="cert-item">
                                             <span class="cert-name">
-                                                Laravel Full-Stack Architecture
+                                                {{ $copy['resume_54'] }}
                                             </span>
 
                                             <span class="cert-year">
-                                                Advanced
+                                                {{ $copy['resume_55'] }}
                                             </span>
                                         </div>
 
                                         <div class="cert-item">
                                             <span class="cert-name">
-                                                FastAPI Backend Architecture
+                                                {{ $copy['resume_56'] }}
                                             </span>
 
                                             <span class="cert-year">
-                                                Backend
+                                                {{ $copy['resume_57'] }}
                                             </span>
                                         </div>
 
                                         <div class="cert-item">
                                             <span class="cert-name">
-                                                MERN Stack Development
+                                                {{ $copy['resume_58'] }}
                                             </span>
 
                                             <span class="cert-year">
-                                                Full Stack
+                                                {{ $copy['resume_59'] }}
                                             </span>
                                         </div>
 
                                         <div class="cert-item">
                                             <span class="cert-name">
-                                                Flutter Application Development
+                                                {{ $copy['resume_60'] }}
                                             </span>
 
                                             <span class="cert-year">
-                                                Cross-Platform
+                                                {{ $copy['resume_61'] }}
                                             </span>
                                         </div>
 
@@ -463,61 +420,57 @@
                                 <div class="timeline-content">
                                     <div class="education-meta">
                                         <span class="degree-level">
-                                            Core Competencies
+                                            {{ $copy['resume_62'] }}
                                         </span>
                                     </div>
 
                                     <h4>
-                                        Software Engineering Capabilities
+                                        {{ $copy['resume_63'] }}
                                     </h4>
 
                                     <p class="description">
-                                        Professional capability across the complete
-                                        software development lifecycle, including
-                                        requirement analysis, architecture planning,
-                                        implementation, testing, deployment,
-                                        maintenance, and system enhancement.
+                                        {{ $copy['resume_64'] }}
                                     </p>
 
                                     <div class="certifications-list">
 
                                         <div class="cert-item">
                                             <span class="cert-name">
-                                                Scalable Application Architecture
+                                                {{ $copy['resume_65'] }}
                                             </span>
 
                                             <span class="cert-year">
-                                                Systems
+                                                {{ $copy['resume_66'] }}
                                             </span>
                                         </div>
 
                                         <div class="cert-item">
                                             <span class="cert-name">
-                                                REST API Design and Integration
+                                                {{ $copy['resume_67'] }}
                                             </span>
 
                                             <span class="cert-year">
-                                                APIs
+                                                {{ $copy['resume_68'] }}
                                             </span>
                                         </div>
 
                                         <div class="cert-item">
                                             <span class="cert-name">
-                                                Database-Driven Applications
+                                                {{ $copy['resume_69'] }}
                                             </span>
 
                                             <span class="cert-year">
-                                                Data
+                                                {{ $copy['resume_70'] }}
                                             </span>
                                         </div>
 
                                         <div class="cert-item">
                                             <span class="cert-name">
-                                                Deployment and System Maintenance
+                                                {{ $copy['resume_71'] }}
                                             </span>
 
                                             <span class="cert-year">
-                                                Operations
+                                                {{ $copy['resume_72'] }}
                                             </span>
                                         </div>
 

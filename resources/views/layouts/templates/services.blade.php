@@ -3,14 +3,12 @@
 
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Services</span>
+        <span class="subtitle">{{ $copy['services_1'] }}</span>
 
-        <h2>Professional Services</h2>
+        <h2>{{ $copy['services_2'] }}</h2>
 
         <p>
-            I provide end-to-end software development services focused on scalable
-            architecture, reliable performance, secure workflows, and user-focused
-            digital experiences across web, backend, and mobile platforms.
+            {{ $copy['services_3'] }}
         </p>
     </div>
     <!-- End Section Title -->
@@ -30,23 +28,21 @@
             >
                 <div class="service-item featured">
                     <div class="featured-tag">
-                        Specialized
+                        {{ $copy['services_4'] }}
                     </div>
 
                     <div class="icon-wrapper">
                         <i class="bi bi-window-stack"></i>
                     </div>
 
-                    <h4>Laravel Application Development</h4>
+                    <h4>{{ $copy['services_5'] }}</h4>
 
                     <p>
-                        Development of secure, scalable, and database-driven Laravel
-                        applications with structured architecture, role-based access,
-                        workflow automation, and maintainable modules.
+                        {{ $copy['services_6'] }}
                     </p>
 
                     <a href="#contact" class="read-more">
-                        <span>Discuss Project</span>
+                        <span>{{ $copy['services_7'] }}</span>
                         <i class="bi bi-arrow-right"></i>
                     </a>
                 </div>
@@ -63,16 +59,14 @@
                         <i class="bi bi-braces-asterisk"></i>
                     </div>
 
-                    <h4>FastAPI Backend Systems</h4>
+                    <h4>{{ $copy['services_8'] }}</h4>
 
                     <p>
-                        Development of efficient FastAPI backend systems for modern
-                        applications, including structured APIs, data validation,
-                        authentication, integrations, and scalable service architecture.
+                        {{ $copy['services_9'] }}
                     </p>
 
                     <a href="#contact" class="read-more">
-                        <span>Discuss Project</span>
+                        <span>{{ $copy['services_7'] }}</span>
                         <i class="bi bi-arrow-right"></i>
                     </a>
                 </div>
@@ -89,16 +83,14 @@
                         <i class="bi bi-code-square"></i>
                     </div>
 
-                    <h4>MERN Stack Development</h4>
+                    <h4>{{ $copy['services_10'] }}</h4>
 
                     <p>
-                        Creation of responsive full-stack applications using the
-                        MERN architecture, with interactive interfaces, organized
-                        backend services, secure authentication, and dynamic data.
+                        {{ $copy['services_11'] }}
                     </p>
 
                     <a href="#contact" class="read-more">
-                        <span>Discuss Project</span>
+                        <span>{{ $copy['services_7'] }}</span>
                         <i class="bi bi-arrow-right"></i>
                     </a>
                 </div>
@@ -115,16 +107,14 @@
                         <i class="bi bi-phone"></i>
                     </div>
 
-                    <h4>Flutter App Development</h4>
+                    <h4>{{ $copy['services_12'] }}</h4>
 
                     <p>
-                        Development of responsive cross-platform applications with
-                        structured architecture, reusable components, API integration,
-                        consistent performance, and intuitive user experiences.
+                        {{ $copy['services_13'] }}
                     </p>
 
                     <a href="#contact" class="read-more">
-                        <span>Discuss Project</span>
+                        <span>{{ $copy['services_7'] }}</span>
                         <i class="bi bi-arrow-right"></i>
                     </a>
                 </div>
@@ -141,16 +131,14 @@
                         <i class="bi bi-diagram-3"></i>
                     </div>
 
-                    <h4>Software Architecture</h4>
+                    <h4>{{ $copy['services_14'] }}</h4>
 
                     <p>
-                        Planning modular and maintainable application structures
-                        that support performance, security, scalability, efficient
-                        data flow, and future business growth.
+                        {{ $copy['services_15'] }}
                     </p>
 
                     <a href="#contact" class="read-more">
-                        <span>Plan Your System</span>
+                        <span>{{ $copy['services_16'] }}</span>
                         <i class="bi bi-arrow-right"></i>
                     </a>
                 </div>
@@ -167,16 +155,14 @@
                         <i class="bi bi-speedometer2"></i>
                     </div>
 
-                    <h4>Dashboards &amp; Web Portals</h4>
+                    <h4>{{ $copy['services_17'] }}</h4>
 
                     <p>
-                        Development of professional dashboards, management portals,
-                        reporting interfaces, role-based panels, workflow systems,
-                        and data-focused administrative applications.
+                        {{ $copy['services_18'] }}
                     </p>
 
                     <a href="#contact" class="read-more">
-                        <span>Build Your Portal</span>
+                        <span>{{ $copy['services_19'] }}</span>
                         <i class="bi bi-arrow-right"></i>
                     </a>
                 </div>
@@ -193,16 +179,14 @@
                         <i class="bi bi-hdd-network"></i>
                     </div>
 
-                    <h4>API Development &amp; Integration</h4>
+                    <h4>{{ $copy['services_20'] }}</h4>
 
                     <p>
-                        Design and integration of structured REST APIs that enable
-                        secure communication between web platforms, mobile apps,
-                        databases, and external services.
+                        {{ $copy['services_21'] }}
                     </p>
 
                     <a href="#contact" class="read-more">
-                        <span>Integrate Your System</span>
+                        <span>{{ $copy['services_22'] }}</span>
                         <i class="bi bi-arrow-right"></i>
                     </a>
                 </div>
@@ -219,16 +203,14 @@
                         <i class="bi bi-gear"></i>
                     </div>
 
-                    <h4>Optimization &amp; Maintenance</h4>
+                    <h4>{{ $copy['services_23'] }}</h4>
 
                     <p>
-                        Application troubleshooting, performance optimization,
-                        feature enhancements, system updates, deployment support,
-                        database improvements, and long-term technical maintenance.
+                        {{ $copy['services_24'] }}
                     </p>
 
                     <a href="#contact" class="read-more">
-                        <span>Improve Your System</span>
+                        <span>{{ $copy['services_25'] }}</span>
                         <i class="bi bi-arrow-right"></i>
                     </a>
                 </div>
@@ -248,19 +230,17 @@
 
                         <div class="col-lg-8">
                             <h3>
-                                Have a Software Project in Mind?
+                                {{ $copy['services_26'] }}
                             </h3>
 
                             <p>
-                                Let’s transform your idea into a secure, scalable,
-                                and professionally engineered digital solution
-                                designed around your business requirements.
+                                {{ $copy['services_27'] }}
                             </p>
                         </div>
 
                         <div class="col-lg-4 text-lg-end text-center">
                             <a href="#contact" class="cta-btn">
-                                Start Your Project
+                                {{ $copy['services_28'] }}
                             </a>
                         </div>
 

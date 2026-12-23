@@ -1,6 +1,5 @@
 <!-- Vendor JS Files -->
 <script src="{{ asset('templates/assets/vendor/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
-<script src="{{ asset('templates/assets/vendor/php-email-form/validate.js') }}"></script>
 <script src="{{ asset('templates/assets/vendor/aos/aos.js') }}"></script>
 <script src="{{ asset('templates/assets/vendor/typed.js/typed.umd.js') }}"></script>
 <script src="{{ asset('templates/assets/vendor/waypoints/noframework.waypoints.js') }}"></script>

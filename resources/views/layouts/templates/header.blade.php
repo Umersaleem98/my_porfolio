@@ -72,10 +72,7 @@
             class="logo d-flex align-items-center me-auto"
             aria-label="Umer Saleem Portfolio Home"
         >
-            <img
-                src="{{ asset('templates/assets/img/logo.webp') }}"
-                alt="Umer Saleem - Software Engineer"
-            >
+            <span class="wordmark">{{ $copy['header_1'] }}<span>.</span></span>
         </a>
         <!-- End Logo -->
 
@@ -84,40 +81,40 @@
             <ul>
                 <li>
                     <a href="#hero" class="active">
-                        Home
+                        {{ $copy['header_2'] }}
                     </a>
                 </li>
 
                 <li>
                     <a href="#about">
-                        About
+                        {{ $copy['header_3'] }}
                     </a>
                 </li>
 
                 <li>
                     <a href="#resume">
-                        Resume
+                        {{ $copy['header_4'] }}
                     </a>
                 </li>
 
                 <li>
                     <a href="#services">
-                        Services
+                        {{ $copy['header_5'] }}
                     </a>
                 </li>
 
                 <li>
                     <a href="#portfolio">
-                        Portfolio
+                        {{ $copy['header_6'] }}
                     </a>
                 </li>
 
                 <li>
                     <a href="#contact">
-                        Contact
+                        {{ $copy['header_7'] }}
                     </a>
                 </li>
-            </ul>
+            <li><a href="/track">{{ $copy['header_8'] }}</a></li></ul>
 
             <i
                 class="mobile-nav-toggle d-xl-none bi bi-list"
@@ -129,9 +126,9 @@
         <!-- Contact Button -->
         <a
             class="btn-getstarted"
-            href="#contact"
+            href="/order"
         >
-            Hire Me
+            {{ $copy['header_9'] }}
         </a>
 
     </div>

@@ -1,0 +1,1 @@
+<div class="order-strip"><div class="container"><div><h2>{{ $copy['order_title'] }}</h2><p>{{ $copy['order_message'] }}</p></div><a class="primary" href="/order">Place your order ↗</a><a href="/track">Track order →</a></div></div>

@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 class Contact extends Model
 {
     use HasFactory;
+    protected $connection = 'inquiries';
 
     public const STATUS_PENDING = 'pending';
     public const STATUS_READ = 'read';

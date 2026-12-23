@@ -22,3 +22,7 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+/storage/app/portfolio/
+
+/storage/app/order-documents/

@@ -3,14 +3,12 @@
 
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">Portfolio</span>
+        <span class="subtitle">{{ $copy['portfollio_9'] }}</span>
 
-        <h2>Featured Projects</h2>
+        <h2>{{ $copy['portfollio_10'] }}</h2>
 
         <p>
-            A selection of advanced software projects demonstrating my experience
-            in Laravel architecture, MERN applications, API-driven systems,
-            role-based platforms, workflow automation, and responsive interfaces.
+            {{ $copy['portfollio_11'] }}
         </p>
     </div>
     <!-- End Section Title -->
@@ -37,23 +35,23 @@
                     data-filter="*"
                     class="filter-active"
                 >
-                    All Projects
+                    {{ $copy['portfollio_12'] }}
                 </li>
 
                 <li data-filter=".filter-laravel">
-                    Laravel
+                    {{ $copy['portfollio_13'] }}
                 </li>
 
                 <li data-filter=".filter-mern">
-                    MERN
+                    {{ $copy['portfollio_14'] }}
                 </li>
 
                 <li data-filter=".filter-react">
-                    React
+                    {{ $copy['portfollio_15'] }}
                 </li>
 
                 <li data-filter=".filter-ai">
-                    AI Systems
+                    {{ $copy['portfollio_16'] }}
                 </li>
             </ul>
             <!-- End Portfolio Filters -->
@@ -72,8 +70,8 @@
 
                         <div class="portfolio-image-container">
                             <img
-                                src="{{ asset('templates/assets/img/portfolio/portfolio-1.webp') }}"
-                                alt="NUST Sharing Network Laravel application"
+                                src="{{ $copy['portfollio_1'] }}"
+                                alt="UI concept for NUST Sharing Network Laravel application"
                                 class="img-fluid"
                                 loading="lazy"
                             >
@@ -81,23 +79,23 @@
                             <div class="portfolio-overlay">
                                 <div class="portfolio-info">
                                     <span class="project-category">
-                                        Laravel Institutional Platform
+                                        {{ $copy['portfollio_17'] }}
                                     </span>
 
-                                    <h4>NUST Sharing Network</h4>
+                                    <h4>{{ $copy['portfollio_18'] }}</h4>
                                 </div>
 
                                 <div class="portfolio-actions">
                                     <a
-                                        href="{{ asset('templates/assets/img/portfolio/portfolio-1.webp') }}"
-                                        class="glightbox portfolio-link"
+                                        href="{{ $copy['portfollio_1'] }}"
+                                        data-type="image" class="glightbox portfolio-link"
                                         aria-label="Preview NUST Sharing Network"
                                     >
                                         <i class="bi bi-plus-lg"></i>
                                     </a>
 
                                     <a
-                                        href="https://github.com/Umersaleem98/Products_donations_UAO"
+                                        href="{{ $copy['portfollio_2'] }}"
                                         class="portfolio-details"
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -111,23 +109,19 @@
 
                         <div class="portfolio-content">
                             <p>
-                                A role-based product donation and request management
-                                platform developed for NUST. It connects donors and
-                                beneficiaries through controlled approval workflows,
-                                product management, request tracking, and dedicated
-                                administrative dashboards.
+                                {{ $copy['portfollio_19'] }}
                             </p>
                         </div>
 
                         <div class="portfolio-meta">
                             <div class="project-tags">
-                                <span class="tag">Laravel</span>
-                                <span class="tag">Role-Based System</span>
-                                <span class="tag">Workflow</span>
+                                <span class="tag">{{ $copy['portfollio_13'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_20'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_21'] }}</span>
                             </div>
 
                             <div class="project-year">
-                                Featured
+                                {{ $copy['portfollio_22'] }}
                             </div>
                         </div>
 
@@ -143,8 +137,8 @@
 
                         <div class="portfolio-image-container">
                             <img
-                                src="{{ asset('templates/assets/img/portfolio/portfolio-2.webp') }}"
-                                alt="FixIt Pro services marketplace"
+                                src="{{ $copy['portfollio_3'] }}"
+                                alt="UI concept for FixIt Pro services marketplace"
                                 class="img-fluid"
                                 loading="lazy"
                             >
@@ -152,23 +146,23 @@
                             <div class="portfolio-overlay">
                                 <div class="portfolio-info">
                                     <span class="project-category">
-                                        Service Marketplace
+                                        {{ $copy['portfollio_23'] }}
                                     </span>
 
-                                    <h4>FixIt Pro</h4>
+                                    <h4>{{ $copy['portfollio_24'] }}</h4>
                                 </div>
 
                                 <div class="portfolio-actions">
                                     <a
-                                        href="{{ asset('templates/assets/img/portfolio/portfolio-2.webp') }}"
-                                        class="glightbox portfolio-link"
+                                        href="{{ $copy['portfollio_3'] }}"
+                                        data-type="image" class="glightbox portfolio-link"
                                         aria-label="Preview FixIt Pro"
                                     >
                                         <i class="bi bi-plus-lg"></i>
                                     </a>
 
                                     <a
-                                        href="https://github.com/Umersaleem98?tab=repositories"
+                                        href="{{ $copy['repo_1'] }}"
                                         class="portfolio-details"
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -182,23 +176,19 @@
 
                         <div class="portfolio-content">
                             <p>
-                                A multi-role services marketplace connecting service
-                                seekers with verified providers. The system includes
-                                provider verification, service requests, document
-                                management, profile workflows, status tracking, and
-                                role-based administrative controls.
+                                {{ $copy['portfollio_25'] }}
                             </p>
                         </div>
 
                         <div class="portfolio-meta">
                             <div class="project-tags">
-                                <span class="tag">Laravel</span>
-                                <span class="tag">Marketplace</span>
-                                <span class="tag">Verification</span>
+                                <span class="tag">{{ $copy['portfollio_13'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_26'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_27'] }}</span>
                             </div>
 
                             <div class="project-year">
-                                Advanced
+                                {{ $copy['portfollio_28'] }}
                             </div>
                         </div>
 
@@ -214,8 +204,8 @@
 
                         <div class="portfolio-image-container">
                             <img
-                                src="{{ asset('templates/assets/img/portfolio/portfolio-3.webp') }}"
-                                alt="Construction IQ estimation and AI platform"
+                                src="{{ $copy['portfollio_5'] }}"
+                                alt="UI concept for Construction IQ estimation and AI platform"
                                 class="img-fluid"
                                 loading="lazy"
                             >
@@ -223,23 +213,23 @@
                             <div class="portfolio-overlay">
                                 <div class="portfolio-info">
                                     <span class="project-category">
-                                        AI-Powered Construction Platform
+                                        {{ $copy['portfollio_29'] }}
                                     </span>
 
-                                    <h4>Construction IQ</h4>
+                                    <h4>{{ $copy['portfollio_30'] }}</h4>
                                 </div>
 
                                 <div class="portfolio-actions">
                                     <a
-                                        href="{{ asset('templates/assets/img/portfolio/portfolio-3.webp') }}"
-                                        class="glightbox portfolio-link"
+                                        href="{{ $copy['portfollio_5'] }}"
+                                        data-type="image" class="glightbox portfolio-link"
                                         aria-label="Preview Construction IQ"
                                     >
                                         <i class="bi bi-plus-lg"></i>
                                     </a>
 
                                     <a
-                                        href="https://github.com/Umersaleem98?tab=repositories"
+                                        href="{{ $copy['repo_2'] }}"
                                         class="portfolio-details"
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -253,22 +243,19 @@
 
                         <div class="portfolio-content">
                             <p>
-                                An intelligent construction estimation and knowledge
-                                platform designed to support document processing,
-                                quotation management, structured project data, and
-                                AI-assisted access to construction-related information.
+                                {{ $copy['portfollio_31'] }}
                             </p>
                         </div>
 
                         <div class="portfolio-meta">
                             <div class="project-tags">
-                                <span class="tag">Laravel</span>
-                                <span class="tag">AI Integration</span>
-                                <span class="tag">Analytics</span>
+                                <span class="tag">{{ $copy['portfollio_13'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_32'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_33'] }}</span>
                             </div>
 
                             <div class="project-year">
-                                AI System
+                                {{ $copy['portfollio_34'] }}
                             </div>
                         </div>
 
@@ -284,8 +271,8 @@
 
                         <div class="portfolio-image-container">
                             <img
-                                src="{{ asset('templates/assets/img/portfolio/portfolio-4.webp') }}"
-                                alt="TeamFlow CRM management dashboard"
+                                src="{{ $copy['portfollio_6'] }}"
+                                alt="UI concept for TeamFlow CRM management dashboard"
                                 class="img-fluid"
                                 loading="lazy"
                             >
@@ -293,23 +280,23 @@
                             <div class="portfolio-overlay">
                                 <div class="portfolio-info">
                                     <span class="project-category">
-                                        Business Management Platform
+                                        {{ $copy['portfollio_35'] }}
                                     </span>
 
-                                    <h4>TeamFlow CRM</h4>
+                                    <h4>{{ $copy['portfollio_36'] }}</h4>
                                 </div>
 
                                 <div class="portfolio-actions">
                                     <a
-                                        href="{{ asset('templates/assets/img/portfolio/portfolio-4.webp') }}"
-                                        class="glightbox portfolio-link"
+                                        href="{{ $copy['portfollio_6'] }}"
+                                        data-type="image" class="glightbox portfolio-link"
                                         aria-label="Preview TeamFlow CRM"
                                     >
                                         <i class="bi bi-plus-lg"></i>
                                     </a>
 
                                     <a
-                                        href="https://github.com/Umersaleem98?tab=repositories"
+                                        href="{{ $copy['repo_3'] }}"
                                         class="portfolio-details"
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -323,22 +310,19 @@
 
                         <div class="portfolio-content">
                             <p>
-                                A responsive CRM application featuring multi-role
-                                access, account approval, team management, task
-                                assignment, attendance tracking, reports, activity
-                                logs, analytics dashboards, and persistent sessions.
+                                {{ $copy['portfollio_37'] }}
                             </p>
                         </div>
 
                         <div class="portfolio-meta">
                             <div class="project-tags">
-                                <span class="tag">React</span>
-                                <span class="tag">CRM</span>
-                                <span class="tag">Dashboard</span>
+                                <span class="tag">{{ $copy['portfollio_15'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_38'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_39'] }}</span>
                             </div>
 
                             <div class="project-year">
-                                Frontend System
+                                {{ $copy['portfollio_40'] }}
                             </div>
                         </div>
 
@@ -354,8 +338,8 @@
 
                         <div class="portfolio-image-container">
                             <img
-                                src="{{ asset('templates/assets/img/portfolio/portfolio-5.webp') }}"
-                                alt="Online mock test and examination portal"
+                                src="{{ $copy['portfollio_7'] }}"
+                                alt="UI concept for Online mock test and examination portal"
                                 class="img-fluid"
                                 loading="lazy"
                             >
@@ -363,23 +347,23 @@
                             <div class="portfolio-overlay">
                                 <div class="portfolio-info">
                                     <span class="project-category">
-                                        Examination Management System
+                                        {{ $copy['portfollio_41'] }}
                                     </span>
 
-                                    <h4>Mock Test Portal</h4>
+                                    <h4>{{ $copy['portfollio_42'] }}</h4>
                                 </div>
 
                                 <div class="portfolio-actions">
                                     <a
-                                        href="{{ asset('templates/assets/img/portfolio/portfolio-5.webp') }}"
-                                        class="glightbox portfolio-link"
+                                        href="{{ $copy['portfollio_7'] }}"
+                                        data-type="image" class="glightbox portfolio-link"
                                         aria-label="Preview Mock Test Portal"
                                     >
                                         <i class="bi bi-plus-lg"></i>
                                     </a>
 
                                     <a
-                                        href="https://github.com/Umersaleem98?tab=repositories"
+                                        href="{{ $copy['repo_4'] }}"
                                         class="portfolio-details"
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -393,22 +377,19 @@
 
                         <div class="portfolio-content">
                             <p>
-                                A complete test preparation platform with categorized
-                                examinations, timed assessments, automatic scoring,
-                                answer reviews, performance history, and bulk question
-                                importing through structured Excel files.
+                                {{ $copy['portfollio_43'] }}
                             </p>
                         </div>
 
                         <div class="portfolio-meta">
                             <div class="project-tags">
-                                <span class="tag">Laravel</span>
-                                <span class="tag">React</span>
-                                <span class="tag">Excel Import</span>
+                                <span class="tag">{{ $copy['portfollio_13'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_15'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_44'] }}</span>
                             </div>
 
                             <div class="project-year">
-                                Education
+                                {{ $copy['portfollio_45'] }}
                             </div>
                         </div>
 
@@ -424,8 +405,8 @@
 
                         <div class="portfolio-image-container">
                             <img
-                                src="{{ asset('templates/assets/img/portfolio/portfolio-6.webp') }}"
-                                alt="MERN admin management dashboard"
+                                src="{{ $copy['portfollio_8'] }}"
+                                alt="UI concept for MERN admin management dashboard"
                                 class="img-fluid"
                                 loading="lazy"
                             >
@@ -433,23 +414,23 @@
                             <div class="portfolio-overlay">
                                 <div class="portfolio-info">
                                     <span class="project-category">
-                                        MERN Management System
+                                        {{ $copy['portfollio_46'] }}
                                     </span>
 
-                                    <h4>MERN Admin Dashboard</h4>
+                                    <h4>{{ $copy['portfollio_47'] }}</h4>
                                 </div>
 
                                 <div class="portfolio-actions">
                                     <a
-                                        href="{{ asset('templates/assets/img/portfolio/portfolio-6.webp') }}"
-                                        class="glightbox portfolio-link"
+                                        href="{{ $copy['portfollio_8'] }}"
+                                        data-type="image" class="glightbox portfolio-link"
                                         aria-label="Preview MERN Admin Dashboard"
                                     >
                                         <i class="bi bi-plus-lg"></i>
                                     </a>
 
                                     <a
-                                        href="https://github.com/Umersaleem98?tab=repositories"
+                                        href="{{ $copy['repo_5'] }}"
                                         class="portfolio-details"
                                         target="_blank"
                                         rel="noopener noreferrer"
@@ -463,22 +444,19 @@
 
                         <div class="portfolio-content">
                             <p>
-                                A full-stack administrative system with JWT-based
-                                authentication, protected routes, role-based access,
-                                record management, search, filtering, pagination,
-                                dashboard analytics, and structured API architecture.
+                                {{ $copy['portfollio_48'] }}
                             </p>
                         </div>
 
                         <div class="portfolio-meta">
                             <div class="project-tags">
-                                <span class="tag">MERN</span>
-                                <span class="tag">JWT</span>
-                                <span class="tag">REST API</span>
+                                <span class="tag">{{ $copy['portfollio_14'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_49'] }}</span>
+                                <span class="tag">{{ $copy['portfollio_50'] }}</span>
                             </div>
 
                             <div class="project-year">
-                                Full Stack
+                                {{ $copy['portfollio_51'] }}
                             </div>
                         </div>
 
@@ -498,24 +476,22 @@
             <div class="row align-items-center">
 
                 <div class="col-lg-8">
-                    <h3>Explore More Development Projects</h3>
+                    <h3>{{ $copy['portfollio_52'] }}</h3>
 
                     <p>
-                        Visit my GitHub profile to explore additional repositories,
-                        application experiments, framework-based projects, and
-                        ongoing software development work.
+                        {{ $copy['portfollio_53'] }}
                     </p>
                 </div>
 
                 <div class="col-lg-4 text-lg-end text-center">
                     <a
-                        href="https://github.com/Umersaleem98?tab=repositories"
+                        href="{{ $copy['repo_6'] }}"
                         class="btn btn-accent"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
                         <i class="bi bi-github me-2"></i>
-                        View More on GitHub
+                        {{ $copy['portfollio_54'] }}
                     </a>
                 </div>
 

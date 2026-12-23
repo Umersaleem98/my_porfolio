@@ -3,11 +3,10 @@
 
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
-        <span class="subtitle">About Me</span>
-        <h2>Professional Profile</h2>
+        <span class="subtitle">{{ $copy['about_7'] }}</span>
+        <h2>{{ $copy['about_8'] }}</h2>
         <p>
-            Software Engineer specializing in software development architecture,
-            scalable web platforms, backend systems, and cross-platform applications.
+            {{ $copy['about_9'] }}
         </p>
     </div>
     <!-- End Section Title -->
@@ -26,7 +25,7 @@
                     <div class="profile-header">
                         <div class="profile-avatar">
                             <img
-                                src="{{ asset('templates/assets/img/profile/profile-square-3.webp') }}"
+                                src="{{ $copy['about_1'] }}"
                                 class="img-fluid"
                                 alt="Umer Saleem - Software Engineer"
                             >
@@ -34,9 +33,9 @@
                             <div class="status-indicator"></div>
                         </div>
 
-                        <h3>Umer Saleem</h3>
+                        <h3>{{ $copy['about_10'] }}</h3>
                         <span class="role">
-                            Software Engineer
+                            {{ $copy['about_11'] }}
                         </span>
                     </div>
 
@@ -44,18 +43,18 @@
                     <div class="profile-stats">
 
                         <div class="stat-item">
-                            <h4>3+</h4>
-                            <p>Years Experience</p>
+                            <h4>{{ $copy['about_12'] }}</h4>
+                            <p>{{ $copy['about_13'] }}</p>
                         </div>
 
                         <div class="stat-item">
-                            <h4>4</h4>
-                            <p>Professional Roles</p>
+                            <h4>{{ $copy['about_14'] }}</h4>
+                            <p>{{ $copy['about_15'] }}</p>
                         </div>
 
                         <div class="stat-item">
-                            <h4>2</h4>
-                            <p>Development Platforms</p>
+                            <h4>{{ $copy['about_16'] }}</h4>
+                            <p>{{ $copy['about_17'] }}</p>
                         </div>
 
                     </div>
@@ -63,12 +62,12 @@
                     <!-- Profile Actions -->
                     <div class="profile-actions">
                         <a
-                            href="{{ asset('templates/assets/files/Umer-Saleem-CV.pdf') }}"
+                            href="{{ $copy['about_2'] }}"
                             class="btn-primary"
                             download
                         >
                             <i class="bi bi-download"></i>
-                            Download CV
+                            {{ $copy['about_18'] }}
                         </a>
 
                         <a
@@ -76,14 +75,14 @@
                             class="btn-secondary"
                         >
                             <i class="bi bi-envelope"></i>
-                            Contact Me
+                            {{ $copy['about_19'] }}
                         </a>
                     </div>
 
                     <!-- Social Profiles -->
                     <div class="social-connect">
                         <a
-                            href="https://www.linkedin.com/in/umer-saleem-4154ba1ba/"
+                            href="{{ $copy['about_3'] }}"
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="Umer Saleem on LinkedIn"
@@ -92,7 +91,7 @@
                         </a>
 
                         <a
-                            href="https://github.com/Umersaleem98"
+                            href="{{ $copy['about_4'] }}"
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="Umer Saleem on GitHub"
@@ -101,7 +100,7 @@
                         </a>
 
                         <a
-                            href="https://instagram.com/candycode153"
+                            href="{{ $copy['about_5'] }}"
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="Umer Saleem on Instagram"
@@ -125,41 +124,23 @@
                     <!-- Biography -->
                     <div class="bio-section">
                         <div class="section-tag">
-                            About Me
+                            {{ $copy['about_7'] }}
                         </div>
 
                         <h2>
-                            Engineering Scalable Digital Solutions with Modern
-                            Development Architecture
+                            {{ $copy['about_20'] }}
                         </h2>
 
                         <p>
-                            I am a results-driven Software Engineer with more than
-                            three years of professional experience designing and
-                            developing responsive, secure, and scalable digital
-                            solutions. My work covers complete application
-                            development—from system planning and architecture to
-                            implementation, integration, deployment, and ongoing
-                            optimization.
+                            {{ $copy['about_21'] }}
                         </p>
 
                         <p>
-                            I specialize in Laravel application development,
-                            FastAPI-based backend systems, MERN stack platforms,
-                            and Flutter cross-platform applications. I focus on
-                            building structured systems with maintainable
-                            architecture, efficient data management, reliable API
-                            communication, and intuitive user experiences.
+                            {{ $copy['about_22'] }}
                         </p>
 
                         <p>
-                            Throughout my professional journey, I have contributed
-                            to institutional platforms, administrative dashboards,
-                            service portals, donation systems, business websites,
-                            and data-driven applications. I approach every project
-                            with a strong understanding of business requirements,
-                            system performance, usability, security, and long-term
-                            scalability.
+                            {{ $copy['about_23'] }}
                         </p>
                     </div>
                     <!-- End Biography -->
@@ -175,8 +156,8 @@
                             <i class="bi bi-briefcase"></i>
 
                             <div class="detail-content">
-                                <span>Professional Experience</span>
-                                <strong>3+ Years</strong>
+                                <span>{{ $copy['about_24'] }}</span>
+                                <strong>{{ $copy['about_25'] }}</strong>
                             </div>
                         </div>
 
@@ -188,8 +169,8 @@
                             <i class="bi bi-mortarboard"></i>
 
                             <div class="detail-content">
-                                <span>Academic Qualification</span>
-                                <strong>BS Information Technology</strong>
+                                <span>{{ $copy['about_26'] }}</span>
+                                <strong>{{ $copy['about_27'] }}</strong>
                             </div>
                         </div>
 
@@ -201,8 +182,8 @@
                             <i class="bi bi-diagram-3"></i>
 
                             <div class="detail-content">
-                                <span>Specialization</span>
-                                <strong>Software Development Architecture</strong>
+                                <span>{{ $copy['about_28'] }}</span>
+                                <strong>{{ $copy['about_29'] }}</strong>
                             </div>
                         </div>
 
@@ -214,8 +195,8 @@
                             <i class="bi bi-layers"></i>
 
                             <div class="detail-content">
-                                <span>Development Focus</span>
-                                <strong>Full-Stack &amp; Cross-Platform</strong>
+                                <span>{{ $copy['about_30'] }}</span>
+                                <strong>{{ $copy['about_31'] }}</strong>
                             </div>
                         </div>
 
@@ -227,8 +208,8 @@
                             <i class="bi bi-geo-alt"></i>
 
                             <div class="detail-content">
-                                <span>Location</span>
-                                <strong>Pakistan</strong>
+                                <span>{{ $copy['about_32'] }}</span>
+                                <strong>{{ $copy['about_33'] }}</strong>
                             </div>
                         </div>
 
@@ -240,8 +221,8 @@
                             <i class="bi bi-calendar-check"></i>
 
                             <div class="detail-content">
-                                <span>Professional Status</span>
-                                <strong>Open to Opportunities</strong>
+                                <span>{{ $copy['about_34'] }}</span>
+                                <strong>{{ $copy['about_35'] }}</strong>
                             </div>
                         </div>
 
@@ -253,11 +234,11 @@
                             <i class="bi bi-envelope"></i>
 
                             <div class="detail-content">
-                                <span>Email Address</span>
+                                <span>{{ $copy['about_36'] }}</span>
 
                                 <strong>
-                                    <a href="mailto:umer.saleem.abbasi109@gmail.com">
-                                        umer.saleem.abbasi109@gmail.com
+                                    <a href="{{ $copy['about_6'] }}">
+                                        {{ $copy['about_37'] }}
                                     </a>
                                 </strong>
                             </div>
@@ -271,8 +252,8 @@
                             <i class="bi bi-code-square"></i>
 
                             <div class="detail-content">
-                                <span>Core Expertise</span>
-                                <strong>Web, API &amp; Mobile Systems</strong>
+                                <span>{{ $copy['about_38'] }}</span>
+                                <strong>{{ $copy['about_39'] }}</strong>
                             </div>
                         </div>
 
@@ -286,11 +267,11 @@
                         data-aos-delay="250"
                     >
                         <div class="section-tag">
-                            Core Expertise
+                            {{ $copy['about_38'] }}
                         </div>
 
                         <h3>
-                            Frameworks &amp; Development Stacks
+                            {{ $copy['about_40'] }}
                         </h3>
 
                         <div class="skills-list skills-animation">
@@ -299,11 +280,11 @@
                             <div class="skill-item">
                                 <div class="skill-info">
                                     <span class="skill-name">
-                                        Laravel Full-Stack Architecture
+                                        {{ $copy['about_41'] }}
                                     </span>
 
                                     <span class="skill-percent">
-                                        90%
+                                        {{ $copy['about_42'] }}
                                     </span>
                                 </div>
 
@@ -312,7 +293,7 @@
                                         class="progress-bar"
                                         role="progressbar"
                                         aria-label="Laravel full-stack architecture proficiency"
-                                        aria-valuenow="90"
+                                        aria-valuenow="{{ min(100,max(0,(int)$copy['about_42'])) }}"
                                         aria-valuemin="0"
                                         aria-valuemax="100"
                                     ></div>
@@ -323,11 +304,11 @@
                             <div class="skill-item">
                                 <div class="skill-info">
                                     <span class="skill-name">
-                                        FastAPI Backend Architecture
+                                        {{ $copy['about_43'] }}
                                     </span>
 
                                     <span class="skill-percent">
-                                        75%
+                                        {{ $copy['about_44'] }}
                                     </span>
                                 </div>
 
@@ -336,7 +317,7 @@
                                         class="progress-bar"
                                         role="progressbar"
                                         aria-label="FastAPI backend architecture proficiency"
-                                        aria-valuenow="75"
+                                        aria-valuenow="{{ min(100,max(0,(int)$copy['about_44'])) }}"
                                         aria-valuemin="0"
                                         aria-valuemax="100"
                                     ></div>
@@ -347,11 +328,11 @@
                             <div class="skill-item">
                                 <div class="skill-info">
                                     <span class="skill-name">
-                                        MERN Stack Development
+                                        {{ $copy['about_45'] }}
                                     </span>
 
                                     <span class="skill-percent">
-                                        80%
+                                        {{ $copy['about_46'] }}
                                     </span>
                                 </div>
 
@@ -360,7 +341,7 @@
                                         class="progress-bar"
                                         role="progressbar"
                                         aria-label="MERN stack development proficiency"
-                                        aria-valuenow="80"
+                                        aria-valuenow="{{ min(100,max(0,(int)$copy['about_46'])) }}"
                                         aria-valuemin="0"
                                         aria-valuemax="100"
                                     ></div>
@@ -371,11 +352,11 @@
                             <div class="skill-item">
                                 <div class="skill-info">
                                     <span class="skill-name">
-                                        Flutter Cross-Platform Development
+                                        {{ $copy['about_47'] }}
                                     </span>
 
                                     <span class="skill-percent">
-                                        75%
+                                        {{ $copy['about_48'] }}
                                     </span>
                                 </div>
 
@@ -384,7 +365,7 @@
                                         class="progress-bar"
                                         role="progressbar"
                                         aria-label="Flutter cross-platform development proficiency"
-                                        aria-valuenow="75"
+                                        aria-valuenow="{{ min(100,max(0,(int)$copy['about_48'])) }}"
                                         aria-valuemin="0"
                                         aria-valuemax="100"
                                     ></div>

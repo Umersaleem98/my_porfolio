@@ -5,16 +5,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Index - Craftivo Bootstrap Template</title>
+    <title>{{ $copy['head_1'] }}</title>
 
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+    <meta name="description" content="{{ $copy['meta_description'] }}">
+    <meta name="theme-color" content="#0b0d16">
 
-    <!-- Favicons -->
-    <link href="{{ asset('templates/assets/img/favicon.png') }}" rel="icon">
-    <link href="{{ asset('templates/assets/img/apple-touch-icon.png') }}" rel="apple-touch-icon">
-
-    <!-- Fonts -->
+    <link rel="icon" href="/us.svg">
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
 
@@ -54,4 +50,6 @@
         href="{{ asset('templates/assets/css/main.css') }}"
         rel="stylesheet"
     >
+<link rel="stylesheet" href="/studio.css">
+<link href="/workspace.css?v=1" rel="stylesheet">
 </head>

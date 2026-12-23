@@ -1,0 +1,1096 @@
+{
+  "about": {
+    "about_1": {
+      "type": "image",
+      "value": "/templates/assets/img/profile/profile-square-3.webp"
+    },
+    "about_2": {
+      "type": "cv",
+      "value": "/templates/assets/files/Umer-Saleem-CV.pdf"
+    },
+    "about_3": {
+      "type": "link",
+      "value": "https://www.linkedin.com/in/umer-saleem-4154ba1ba/"
+    },
+    "about_4": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98"
+    },
+    "about_5": {
+      "type": "link",
+      "value": "https://instagram.com/candycode153"
+    },
+    "about_6": {
+      "type": "link",
+      "value": "mailto:info@candycodecoffee.site"
+    },
+    "about_7": {
+      "type": "text",
+      "value": "About Me"
+    },
+    "about_8": {
+      "type": "text",
+      "value": "Professional Profile"
+    },
+    "about_9": {
+      "type": "text",
+      "value": "Software Engineer specializing in software development architecture, scalable web platforms, backend systems, and cross-platform applications."
+    },
+    "about_10": {
+      "type": "text",
+      "value": "Umer Saleem"
+    },
+    "about_11": {
+      "type": "text",
+      "value": "Software Engineer"
+    },
+    "about_12": {
+      "type": "text",
+      "value": "3+"
+    },
+    "about_13": {
+      "type": "text",
+      "value": "Years Experience"
+    },
+    "about_14": {
+      "type": "text",
+      "value": "4"
+    },
+    "about_15": {
+      "type": "text",
+      "value": "Professional Roles"
+    },
+    "about_16": {
+      "type": "text",
+      "value": "2"
+    },
+    "about_17": {
+      "type": "text",
+      "value": "Development Platforms"
+    },
+    "about_18": {
+      "type": "text",
+      "value": "Download CV"
+    },
+    "about_19": {
+      "type": "text",
+      "value": "Contact Me"
+    },
+    "about_20": {
+      "type": "text",
+      "value": "Engineering Scalable Digital Solutions with Modern Development Architecture"
+    },
+    "about_21": {
+      "type": "text",
+      "value": "I am a results-driven Software Engineer with more than three years of professional experience designing and developing responsive, secure, and scalable digital solutions. My work covers complete application development—from system planning and architecture to implementation, integration, deployment, and ongoing optimization."
+    },
+    "about_22": {
+      "type": "text",
+      "value": "I specialize in Laravel application development, FastAPI-based backend systems, MERN stack platforms, and Flutter cross-platform applications. I focus on building structured systems with maintainable architecture, efficient data management, reliable API communication, and intuitive user experiences."
+    },
+    "about_23": {
+      "type": "text",
+      "value": "Throughout my professional journey, I have contributed to institutional platforms, administrative dashboards, service portals, donation systems, business websites, and data-driven applications. I approach every project with a strong understanding of business requirements, system performance, usability, security, and long-term scalability."
+    },
+    "about_24": {
+      "type": "text",
+      "value": "Professional Experience"
+    },
+    "about_25": {
+      "type": "text",
+      "value": "3+ Years"
+    },
+    "about_26": {
+      "type": "text",
+      "value": "Academic Qualification"
+    },
+    "about_27": {
+      "type": "text",
+      "value": "BS Information Technology"
+    },
+    "about_28": {
+      "type": "text",
+      "value": "Specialization"
+    },
+    "about_29": {
+      "type": "text",
+      "value": "Software Development Architecture"
+    },
+    "about_30": {
+      "type": "text",
+      "value": "Development Focus"
+    },
+    "about_31": {
+      "type": "text",
+      "value": "Full-Stack & Cross-Platform"
+    },
+    "about_32": {
+      "type": "text",
+      "value": "Location"
+    },
+    "about_33": {
+      "type": "text",
+      "value": "Pakistan"
+    },
+    "about_34": {
+      "type": "text",
+      "value": "Professional Status"
+    },
+    "about_35": {
+      "type": "text",
+      "value": "Open to Opportunities"
+    },
+    "about_36": {
+      "type": "text",
+      "value": "Email Address"
+    },
+    "about_37": {
+      "type": "text",
+      "value": "info@candycodecoffee.site"
+    },
+    "about_38": {
+      "type": "text",
+      "value": "Core Expertise"
+    },
+    "about_39": {
+      "type": "text",
+      "value": "Web, API & Mobile Systems"
+    },
+    "about_40": {
+      "type": "text",
+      "value": "Frameworks & Development Stacks"
+    },
+    "about_41": {
+      "type": "text",
+      "value": "Laravel Full-Stack Architecture"
+    },
+    "about_42": {
+      "type": "text",
+      "value": "90%"
+    },
+    "about_43": {
+      "type": "text",
+      "value": "FastAPI Backend Architecture"
+    },
+    "about_44": {
+      "type": "text",
+      "value": "75%"
+    },
+    "about_45": {
+      "type": "text",
+      "value": "MERN Stack Development"
+    },
+    "about_46": {
+      "type": "text",
+      "value": "80%"
+    },
+    "about_47": {
+      "type": "text",
+      "value": "Flutter Cross-Platform Development"
+    },
+    "about_48": {
+      "type": "text",
+      "value": "75%"
+    }
+  },
+  "contact": {
+    "contact_1": {
+      "type": "link",
+      "value": "mailto:info@candycodecoffee.site"
+    },
+    "contact_2": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98"
+    },
+    "contact_3": {
+      "type": "link",
+      "value": "https://www.linkedin.com/in/umer-saleem-4154ba1ba/"
+    },
+    "contact_4": {
+      "type": "text",
+      "value": "Contact"
+    },
+    "contact_5": {
+      "type": "text",
+      "value": "Let’s Build Something Valuable"
+    },
+    "contact_6": {
+      "type": "text",
+      "value": "Have a software project, collaboration opportunity, or technical challenge? Share your requirements and let’s discuss how your idea can be transformed into a secure, scalable, and professional solution."
+    },
+    "contact_7": {
+      "type": "text",
+      "value": "Location"
+    },
+    "contact_8": {
+      "type": "text",
+      "value": "Pakistan"
+    },
+    "contact_9": {
+      "type": "text",
+      "value": "Email Me"
+    },
+    "contact_10": {
+      "type": "text",
+      "value": "info@candycodecoffee.site"
+    },
+    "contact_11": {
+      "type": "text",
+      "value": "Professional Availability"
+    },
+    "contact_12": {
+      "type": "text",
+      "value": "Available for software development roles, freelance projects, and professional collaborations."
+    },
+    "contact_13": {
+      "type": "text",
+      "value": "GitHub Profile"
+    },
+    "contact_14": {
+      "type": "text",
+      "value": "github.com/Umersaleem98"
+    },
+    "contact_15": {
+      "type": "text",
+      "value": "LinkedIn Profile"
+    },
+    "contact_16": {
+      "type": "text",
+      "value": "Connect on LinkedIn"
+    },
+    "contact_17": {
+      "type": "text",
+      "value": "Message Sent Successfully"
+    },
+    "contact_18": {
+      "type": "text",
+      "value": "Thank You!"
+    },
+    "contact_19": {
+      "type": "text",
+      "value": "Done"
+    },
+    "contact_21": {
+      "type": "text",
+      "value": "Please Check Your Information"
+    },
+    "contact_22": {
+      "type": "text",
+      "value": "Your message could not be submitted because some information requires correction."
+    },
+    "contact_24": {
+      "type": "text",
+      "value": "Review Form"
+    }
+  },
+  "footer": {
+    "footer_1": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98"
+    },
+    "footer_2": {
+      "type": "link",
+      "value": "https://www.linkedin.com/in/umer-saleem-4154ba1ba/"
+    },
+    "footer_3": {
+      "type": "link",
+      "value": "https://instagram.com/candycode153"
+    },
+    "footer_4": {
+      "type": "text",
+      "value": "Umer Saleem"
+    },
+    "footer_5": {
+      "type": "text",
+      "value": "Software engineer · Candy Code & Coffee"
+    },
+    "footer_6": {
+      "type": "text",
+      "value": "Work"
+    },
+    "footer_7": {
+      "type": "text",
+      "value": "Services"
+    },
+    "footer_8": {
+      "type": "text",
+      "value": "Contact"
+    },
+    "footer_9": {
+      "type": "text",
+      "value": "Place your order"
+    },
+    "footer_10": {
+      "type": "text",
+      "value": "Track order"
+    },
+    "footer_11": {
+      "type": "text",
+      "value": "Admin login"
+    }
+  },
+  "head": {
+    "head_1": {
+      "type": "text",
+      "value": "Umer Saleem | Software Engineer · Candy Code & Coffee"
+    },
+    "meta_description": {
+      "type": "text",
+      "value": "Explore Umer Saleem’s web applications, APIs and dashboards built with Laravel, React and FastAPI. View selected projects or discuss your next build."
+    }
+  },
+  "header": {
+    "header_1": {
+      "type": "text",
+      "value": "Umer Saleem"
+    },
+    "header_2": {
+      "type": "text",
+      "value": "Home"
+    },
+    "header_3": {
+      "type": "text",
+      "value": "About"
+    },
+    "header_4": {
+      "type": "text",
+      "value": "Resume"
+    },
+    "header_5": {
+      "type": "text",
+      "value": "Services"
+    },
+    "header_6": {
+      "type": "text",
+      "value": "Work"
+    },
+    "header_7": {
+      "type": "text",
+      "value": "Contact"
+    },
+    "header_8": {
+      "type": "text",
+      "value": "Track order"
+    },
+    "header_9": {
+      "type": "text",
+      "value": "Place your order"
+    }
+  },
+  "hero": {
+    "hero_1": {
+      "type": "cv",
+      "value": "/templates/assets/files/Umer-Saleem-CV.pdf"
+    },
+    "hero_2": {
+      "type": "text",
+      "value": "Software engineer"
+    },
+    "hero_3": {
+      "type": "text",
+      "value": "Umer"
+    },
+    "hero_4": {
+      "type": "text",
+      "value": "Saleem."
+    },
+    "hero_5": {
+      "type": "text",
+      "value": "I build web applications and APIs for teams that need to manage projects, customers and everyday operations."
+    },
+    "hero_6": {
+      "type": "text",
+      "value": "Laravel"
+    },
+    "hero_7": {
+      "type": "text",
+      "value": "React"
+    },
+    "hero_8": {
+      "type": "text",
+      "value": "FastAPI"
+    },
+    "hero_9": {
+      "type": "text",
+      "value": "View my work"
+    },
+    "hero_10": {
+      "type": "text",
+      "value": "Download CV"
+    },
+    "hero_11": {
+      "type": "image",
+      "value": "/templates/assets/img/profile/profile-bg-5.webp"
+    }
+  },
+  "portfollio": {
+    "portfollio_1": {
+      "type": "image",
+      "value": "/templates/assets/img/portfolio/portfolio-1.webp?v=ui1"
+    },
+    "portfollio_2": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98/Products_donations_UAO"
+    },
+    "portfollio_3": {
+      "type": "image",
+      "value": "/templates/assets/img/portfolio/portfolio-2.webp?v=ui1"
+    },
+    "portfollio_5": {
+      "type": "image",
+      "value": "/templates/assets/img/portfolio/portfolio-3.webp?v=ui1"
+    },
+    "portfollio_6": {
+      "type": "image",
+      "value": "/templates/assets/img/portfolio/portfolio-4.webp?v=ui1"
+    },
+    "portfollio_7": {
+      "type": "image",
+      "value": "/templates/assets/img/portfolio/portfolio-5.webp?v=ui1"
+    },
+    "portfollio_8": {
+      "type": "image",
+      "value": "/templates/assets/img/portfolio/portfolio-6.webp?v=ui1"
+    },
+    "portfollio_9": {
+      "type": "text",
+      "value": "Portfolio"
+    },
+    "portfollio_10": {
+      "type": "text",
+      "value": "Featured Projects"
+    },
+    "portfollio_11": {
+      "type": "text",
+      "value": "A selection of advanced software projects demonstrating my experience in Laravel architecture, MERN applications, API-driven systems, role-based platforms, workflow automation, and responsive interfaces."
+    },
+    "portfollio_12": {
+      "type": "text",
+      "value": "All Projects"
+    },
+    "portfollio_13": {
+      "type": "text",
+      "value": "Laravel"
+    },
+    "portfollio_14": {
+      "type": "text",
+      "value": "MERN"
+    },
+    "portfollio_15": {
+      "type": "text",
+      "value": "React"
+    },
+    "portfollio_16": {
+      "type": "text",
+      "value": "AI Systems"
+    },
+    "portfollio_17": {
+      "type": "text",
+      "value": "Laravel Institutional Platform"
+    },
+    "portfollio_18": {
+      "type": "text",
+      "value": "NUST Sharing Network"
+    },
+    "portfollio_19": {
+      "type": "text",
+      "value": "A role-based product donation and request management platform developed for NUST. It connects donors and beneficiaries through controlled approval workflows, product management, request tracking, and dedicated administrative dashboards."
+    },
+    "portfollio_20": {
+      "type": "text",
+      "value": "Role-Based System"
+    },
+    "portfollio_21": {
+      "type": "text",
+      "value": "Workflow"
+    },
+    "portfollio_22": {
+      "type": "text",
+      "value": "Featured"
+    },
+    "portfollio_23": {
+      "type": "text",
+      "value": "Service Marketplace"
+    },
+    "portfollio_24": {
+      "type": "text",
+      "value": "FixIt Pro"
+    },
+    "portfollio_25": {
+      "type": "text",
+      "value": "A multi-role services marketplace connecting service seekers with verified providers. The system includes provider verification, service requests, document management, profile workflows, status tracking, and role-based administrative controls."
+    },
+    "portfollio_26": {
+      "type": "text",
+      "value": "Marketplace"
+    },
+    "portfollio_27": {
+      "type": "text",
+      "value": "Verification"
+    },
+    "portfollio_28": {
+      "type": "text",
+      "value": "Advanced"
+    },
+    "portfollio_29": {
+      "type": "text",
+      "value": "AI-Powered Construction Platform"
+    },
+    "portfollio_30": {
+      "type": "text",
+      "value": "Construction IQ"
+    },
+    "portfollio_31": {
+      "type": "text",
+      "value": "An intelligent construction estimation and knowledge platform designed to support document processing, quotation management, structured project data, and AI-assisted access to construction-related information."
+    },
+    "portfollio_32": {
+      "type": "text",
+      "value": "AI Integration"
+    },
+    "portfollio_33": {
+      "type": "text",
+      "value": "Analytics"
+    },
+    "portfollio_34": {
+      "type": "text",
+      "value": "AI System"
+    },
+    "portfollio_35": {
+      "type": "text",
+      "value": "Business Management Platform"
+    },
+    "portfollio_36": {
+      "type": "text",
+      "value": "TeamFlow CRM"
+    },
+    "portfollio_37": {
+      "type": "text",
+      "value": "A responsive CRM application featuring multi-role access, account approval, team management, task assignment, attendance tracking, reports, activity logs, analytics dashboards, and persistent sessions."
+    },
+    "portfollio_38": {
+      "type": "text",
+      "value": "CRM"
+    },
+    "portfollio_39": {
+      "type": "text",
+      "value": "Dashboard"
+    },
+    "portfollio_40": {
+      "type": "text",
+      "value": "Frontend System"
+    },
+    "portfollio_41": {
+      "type": "text",
+      "value": "Examination Management System"
+    },
+    "portfollio_42": {
+      "type": "text",
+      "value": "Mock Test Portal"
+    },
+    "portfollio_43": {
+      "type": "text",
+      "value": "A complete test preparation platform with categorized examinations, timed assessments, automatic scoring, answer reviews, performance history, and bulk question importing through structured Excel files."
+    },
+    "portfollio_44": {
+      "type": "text",
+      "value": "Excel Import"
+    },
+    "portfollio_45": {
+      "type": "text",
+      "value": "Education"
+    },
+    "portfollio_46": {
+      "type": "text",
+      "value": "MERN Management System"
+    },
+    "portfollio_47": {
+      "type": "text",
+      "value": "MERN Admin Dashboard"
+    },
+    "portfollio_48": {
+      "type": "text",
+      "value": "A full-stack administrative system with JWT-based authentication, protected routes, role-based access, record management, search, filtering, pagination, dashboard analytics, and structured API architecture."
+    },
+    "portfollio_49": {
+      "type": "text",
+      "value": "JWT"
+    },
+    "portfollio_50": {
+      "type": "text",
+      "value": "REST API"
+    },
+    "portfollio_51": {
+      "type": "text",
+      "value": "Full Stack"
+    },
+    "portfollio_52": {
+      "type": "text",
+      "value": "Explore More Development Projects"
+    },
+    "portfollio_53": {
+      "type": "text",
+      "value": "Visit my GitHub profile to explore additional repositories, application experiments, framework-based projects, and ongoing software development work."
+    },
+    "portfollio_54": {
+      "type": "text",
+      "value": "View More on GitHub"
+    },
+    "repo_1": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98?tab=repositories"
+    },
+    "repo_2": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98?tab=repositories"
+    },
+    "repo_3": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98?tab=repositories"
+    },
+    "repo_4": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98?tab=repositories"
+    },
+    "repo_5": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98?tab=repositories"
+    },
+    "repo_6": {
+      "type": "link",
+      "value": "https://github.com/Umersaleem98?tab=repositories"
+    }
+  },
+  "resume": {
+    "resume_1": {
+      "type": "text",
+      "value": "Resume"
+    },
+    "resume_2": {
+      "type": "text",
+      "value": "Professional Resume"
+    },
+    "resume_3": {
+      "type": "text",
+      "value": "A results-driven Software Engineer with over three years of experience designing, developing, and maintaining scalable web platforms, backend systems, administrative portals, REST APIs, and cross-platform applications."
+    },
+    "resume_4": {
+      "type": "text",
+      "value": "Experience"
+    },
+    "resume_5": {
+      "type": "text",
+      "value": "Professional Journey"
+    },
+    "resume_6": {
+      "type": "text",
+      "value": "My professional journey reflects continuous growth across software engineering, Laravel development, system architecture, platform modernization, and full-stack application development."
+    },
+    "resume_7": {
+      "type": "text",
+      "value": "Current"
+    },
+    "resume_8": {
+      "type": "text",
+      "value": "Software Engineer"
+    },
+    "resume_9": {
+      "type": "text",
+      "value": "Zakat Foundation Institute"
+    },
+    "resume_10": {
+      "type": "text",
+      "value": "March 2025 – Present"
+    },
+    "resume_11": {
+      "type": "text",
+      "value": "Responsible for developing, modernizing, and maintaining institutional web platforms. My work includes application architecture, responsive interface development, content management, performance optimization, technical integrations, and the delivery of reliable digital solutions aligned with organizational requirements."
+    },
+    "resume_12": {
+      "type": "text",
+      "value": "Web Architecture"
+    },
+    "resume_13": {
+      "type": "text",
+      "value": "Laravel"
+    },
+    "resume_14": {
+      "type": "text",
+      "value": "WordPress"
+    },
+    "resume_15": {
+      "type": "text",
+      "value": "System Integration"
+    },
+    "resume_16": {
+      "type": "text",
+      "value": "Software Engineer – MTO"
+    },
+    "resume_17": {
+      "type": "text",
+      "value": "National University of Sciences and Technology"
+    },
+    "resume_18": {
+      "type": "text",
+      "value": "May 2024 – Present"
+    },
+    "resume_19": {
+      "type": "text",
+      "value": "Contributing to the design and development of institutional digital platforms, including role-based systems, administrative dashboards, workflow automation, database-driven applications, and user-focused portals. I translate operational requirements into secure, structured, and scalable software solutions."
+    },
+    "resume_20": {
+      "type": "text",
+      "value": "Laravel Architecture"
+    },
+    "resume_21": {
+      "type": "text",
+      "value": "Role-Based Systems"
+    },
+    "resume_22": {
+      "type": "text",
+      "value": "Workflow Automation"
+    },
+    "resume_23": {
+      "type": "text",
+      "value": "Platform Deployment"
+    },
+    "resume_24": {
+      "type": "text",
+      "value": "PHP/Laravel Developer"
+    },
+    "resume_25": {
+      "type": "text",
+      "value": "Glow Logix"
+    },
+    "resume_26": {
+      "type": "text",
+      "value": "January 2024 – May 2024"
+    },
+    "resume_27": {
+      "type": "text",
+      "value": "Developed and maintained database-driven web applications using structured Laravel architecture. Contributed to backend modules, responsive interfaces, database operations, application debugging, and feature implementation based on business and client requirements."
+    },
+    "resume_28": {
+      "type": "text",
+      "value": "Application Development"
+    },
+    "resume_29": {
+      "type": "text",
+      "value": "Database Systems"
+    },
+    "resume_30": {
+      "type": "text",
+      "value": "Swem Technology"
+    },
+    "resume_31": {
+      "type": "text",
+      "value": "July 2023 – December 2023"
+    },
+    "resume_32": {
+      "type": "text",
+      "value": "Built and supported responsive web applications while strengthening practical expertise in Laravel development, structured backend systems, database management, reusable components, debugging, and collaborative software delivery."
+    },
+    "resume_33": {
+      "type": "text",
+      "value": "Laravel Development"
+    },
+    "resume_34": {
+      "type": "text",
+      "value": "Backend Architecture"
+    },
+    "resume_35": {
+      "type": "text",
+      "value": "Responsive Systems"
+    },
+    "resume_36": {
+      "type": "text",
+      "value": "Education"
+    },
+    "resume_37": {
+      "type": "text",
+      "value": "Academic Background"
+    },
+    "resume_38": {
+      "type": "text",
+      "value": "My academic foundation in Information Technology, supported by professional Laravel training and continuous framework-based learning, enables me to approach software development with both technical knowledge and practical engineering experience."
+    },
+    "resume_39": {
+      "type": "text",
+      "value": "Bachelor’s Degree"
+    },
+    "resume_40": {
+      "type": "text",
+      "value": "Bachelor of Science in Information Technology"
+    },
+    "resume_41": {
+      "type": "text",
+      "value": "Developed a strong academic foundation in software development, database systems, information systems, web technologies, programming concepts, system analysis, and software project development."
+    },
+    "resume_42": {
+      "type": "text",
+      "value": "Software and Information Technology Foundation"
+    },
+    "resume_43": {
+      "type": "text",
+      "value": "2022"
+    },
+    "resume_44": {
+      "type": "text",
+      "value": "Certification"
+    },
+    "resume_45": {
+      "type": "text",
+      "value": "Laravel Development Certification"
+    },
+    "resume_46": {
+      "type": "text",
+      "value": "SEECS, NUST Islamabad"
+    },
+    "resume_47": {
+      "type": "text",
+      "value": "Completed professional training in Laravel application development with a focus on structured architecture, secure application workflows, database integration, reusable components, and scalable web solutions."
+    },
+    "resume_48": {
+      "type": "text",
+      "value": "Professional Laravel Development Training"
+    },
+    "resume_49": {
+      "type": "text",
+      "value": "Ongoing"
+    },
+    "resume_50": {
+      "type": "text",
+      "value": "Professional Development"
+    },
+    "resume_51": {
+      "type": "text",
+      "value": "Software Development Architecture"
+    },
+    "resume_52": {
+      "type": "text",
+      "value": "Framework-Based Engineering"
+    },
+    "resume_53": {
+      "type": "text",
+      "value": "Continuously developing practical expertise in modern application architecture, API-driven systems, full-stack platforms, cross-platform development, performance optimization, and scalable software engineering practices."
+    },
+    "resume_54": {
+      "type": "text",
+      "value": "Laravel Full-Stack Architecture"
+    },
+    "resume_55": {
+      "type": "text",
+      "value": "Advanced"
+    },
+    "resume_56": {
+      "type": "text",
+      "value": "FastAPI Backend Architecture"
+    },
+    "resume_57": {
+      "type": "text",
+      "value": "Backend"
+    },
+    "resume_58": {
+      "type": "text",
+      "value": "MERN Stack Development"
+    },
+    "resume_59": {
+      "type": "text",
+      "value": "Full Stack"
+    },
+    "resume_60": {
+      "type": "text",
+      "value": "Flutter Application Development"
+    },
+    "resume_61": {
+      "type": "text",
+      "value": "Cross-Platform"
+    },
+    "resume_62": {
+      "type": "text",
+      "value": "Core Competencies"
+    },
+    "resume_63": {
+      "type": "text",
+      "value": "Software Engineering Capabilities"
+    },
+    "resume_64": {
+      "type": "text",
+      "value": "Professional capability across the complete software development lifecycle, including requirement analysis, architecture planning, implementation, testing, deployment, maintenance, and system enhancement."
+    },
+    "resume_65": {
+      "type": "text",
+      "value": "Scalable Application Architecture"
+    },
+    "resume_66": {
+      "type": "text",
+      "value": "Systems"
+    },
+    "resume_67": {
+      "type": "text",
+      "value": "REST API Design and Integration"
+    },
+    "resume_68": {
+      "type": "text",
+      "value": "APIs"
+    },
+    "resume_69": {
+      "type": "text",
+      "value": "Database-Driven Applications"
+    },
+    "resume_70": {
+      "type": "text",
+      "value": "Data"
+    },
+    "resume_71": {
+      "type": "text",
+      "value": "Deployment and System Maintenance"
+    },
+    "resume_72": {
+      "type": "text",
+      "value": "Operations"
+    }
+  },
+  "services": {
+    "services_1": {
+      "type": "text",
+      "value": "Services"
+    },
+    "services_2": {
+      "type": "text",
+      "value": "Professional Services"
+    },
+    "services_3": {
+      "type": "text",
+      "value": "I provide end-to-end software development services focused on scalable architecture, reliable performance, secure workflows, and user-focused digital experiences across web, backend, and mobile platforms."
+    },
+    "services_4": {
+      "type": "text",
+      "value": "Specialized"
+    },
+    "services_5": {
+      "type": "text",
+      "value": "Laravel Application Development"
+    },
+    "services_6": {
+      "type": "text",
+      "value": "Development of secure, scalable, and database-driven Laravel applications with structured architecture, role-based access, workflow automation, and maintainable modules."
+    },
+    "services_7": {
+      "type": "text",
+      "value": "Discuss Project"
+    },
+    "services_8": {
+      "type": "text",
+      "value": "FastAPI Backend Systems"
+    },
+    "services_9": {
+      "type": "text",
+      "value": "Development of efficient FastAPI backend systems for modern applications, including structured APIs, data validation, authentication, integrations, and scalable service architecture."
+    },
+    "services_10": {
+      "type": "text",
+      "value": "MERN Stack Development"
+    },
+    "services_11": {
+      "type": "text",
+      "value": "Creation of responsive full-stack applications using the MERN architecture, with interactive interfaces, organized backend services, secure authentication, and dynamic data."
+    },
+    "services_12": {
+      "type": "text",
+      "value": "Flutter App Development"
+    },
+    "services_13": {
+      "type": "text",
+      "value": "Development of responsive cross-platform applications with structured architecture, reusable components, API integration, consistent performance, and intuitive user experiences."
+    },
+    "services_14": {
+      "type": "text",
+      "value": "Software Architecture"
+    },
+    "services_15": {
+      "type": "text",
+      "value": "Planning modular and maintainable application structures that support performance, security, scalability, efficient data flow, and future business growth."
+    },
+    "services_16": {
+      "type": "text",
+      "value": "Plan Your System"
+    },
+    "services_17": {
+      "type": "text",
+      "value": "Dashboards & Web Portals"
+    },
+    "services_18": {
+      "type": "text",
+      "value": "Development of professional dashboards, management portals, reporting interfaces, role-based panels, workflow systems, and data-focused administrative applications."
+    },
+    "services_19": {
+      "type": "text",
+      "value": "Build Your Portal"
+    },
+    "services_20": {
+      "type": "text",
+      "value": "API Development & Integration"
+    },
+    "services_21": {
+      "type": "text",
+      "value": "Design and integration of structured REST APIs that enable secure communication between web platforms, mobile apps, databases, and external services."
+    },
+    "services_22": {
+      "type": "text",
+      "value": "Integrate Your System"
+    },
+    "services_23": {
+      "type": "text",
+      "value": "Optimization & Maintenance"
+    },
+    "services_24": {
+      "type": "text",
+      "value": "Application troubleshooting, performance optimization, feature enhancements, system updates, deployment support, database improvements, and long-term technical maintenance."
+    },
+    "services_25": {
+      "type": "text",
+      "value": "Improve Your System"
+    },
+    "services_26": {
+      "type": "text",
+      "value": "Have a Software Project in Mind?"
+    },
+    "services_27": {
+      "type": "text",
+      "value": "Let’s transform your idea into a secure, scalable, and professionally engineered digital solution designed around your business requirements."
+    },
+    "services_28": {
+      "type": "text",
+      "value": "Start Your Project"
+    }
+  },
+  "whatsapp": {
+    "whatsapp_1": {
+      "type": "link",
+      "value": "https://wa.me/923122096659?text=Hello%20Umer%20Saleem%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20software%20development%20project.%20Please%20let%20me%20know%20when%20you%20are%20available."
+    },
+    "whatsapp_2": {
+      "type": "text",
+      "value": "Live WhatsApp Chat"
+    },
+    "whatsapp_3": {
+      "type": "text",
+      "value": "Hi! Have a software project in mind? Message me to discuss your requirements and get a professional consultation."
+    },
+    "whatsapp_4": {
+      "type": "text",
+      "value": "Live Chat"
+    }
+  },
+  "ordering": {
+    "order_title": {
+      "type": "text",
+      "value": "Have a project in mind?"
+    },
+    "order_message": {
+      "type": "text",
+      "value": "Send your brief and follow progress with a private tracking ID."
+    }
+  }
+}

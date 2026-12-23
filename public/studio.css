@@ -1,0 +1,33 @@
+:root,.dark-background,.light-background,.footer{--background-color:#0c0e17;--surface-color:#171b29;--heading-color:#faf9ff;--default-color:#ccd0dd;--accent-color:#9565ed;--nav-hover-color:#c6afff;--nav-mobile-background-color:#141725}
+#header{background:#0c0e17ed;border-bottom:1px solid #ffffff14;backdrop-filter:blur(16px);padding:17px 0}
+.wordmark{font:750 23px/1.2 var(--heading-font);color:white;letter-spacing:-1px}
+.wordmark span,.intro em{color:#beabff;font-style:normal}
+#header .btn-getstarted,.intro-actions a:first-child{background:#c7b6ff;color:#19142c;font-weight:700;border-radius:9px}
+.intro{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(650px,87svh,910px);padding:145px 0 88px;background:linear-gradient(90deg,#0c0e17 8%,#0c0e17ed 35%,#0c0e1720 76%),linear-gradient(0deg,#0c0e17,transparent 26%),url('/templates/assets/img/profile/profile-bg-5.webp') center 28%/cover}
+.intro-copy{max-width:670px;animation:rise .65s ease-out}
+.eyebrow,.stack{display:flex;gap:15px;align-items:center;font:600 13px/1.5 monospace;letter-spacing:2px;color:#d7caff;text-transform:uppercase}
+.eyebrow span{background:#bb9bff;width:44px;height:2px}
+.intro h1{font-size:clamp(62px,7.65vw,122px);line-height:1.04;letter-spacing:-.065em;font-weight:800;margin:22px 0}
+.intro p{font-size:clamp(18px,1.5vw,22px);line-height:1.65;max-width:535px;color:#d7d8e1}
+.stack{color:#ecebf5;letter-spacing:1px;margin:26px 0 38px}
+.stack b{color:#9681d3}
+.intro-actions,.closing,.closing nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.intro-actions a{padding:16px 23px;border:1px solid #ffffff42;border-radius:9px;color:white;font-weight:600}
+.intro-actions i{margin-left:12px}
+.intro-actions a:hover{transform:translateY(-3px);border-color:#c7b6ff}
+.section{padding:86px 0;scroll-margin-top:65px}
+#portfolio,#resume,#contact{background:#111420}
+.section-title h2{letter-spacing:-.045em}
+.closing{padding:44px 16px;justify-content:space-between}
+.closing p{margin:8px 0;color:#aab0c2}
+.closing nav a{color:#eeeaff;padding:8px}
+.closing i{font-size:22px}
+.closing nav a:hover,.footer .credits a{color:#cab8ff}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@media(max-width:767px){
+#header{padding:14px 0}.wordmark{font-size:19px}.intro{background:linear-gradient(0deg,#0c0e17 42%,transparent 82%),url('/templates/assets/img/profile/profile-bg-5.webp') 69% 45px/auto 400px no-repeat #0c0e17;padding:320px 0 58px;min-height:0}
+.intro-copy{padding:0 7px}.intro h1{font-size:14vw;margin:14px 0}.intro p{font-size:17px}.stack,.eyebrow{font-size:11px;gap:10px}.stack{margin:20px 0 26px}
+.intro-actions{gap:9px}.intro-actions a{padding:13px 11px;font-size:14px}.intro-actions i{margin-left:4px}
+.section{padding:55px 0}.closing{display:grid;gap:12px}.closing nav a{padding:7px 6px}body{overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){.intro-copy{animation:none}[data-aos]{opacity:1!important;transform:none!important;transition:none!important}}
